@@ -1,0 +1,250 @@
+INFO:     Started server process [64597]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+2026-04-01 19:27:23,997 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:27:24,011 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:27:24,011 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:27:24,011 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:27:24,014 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:27:24,529 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:27:24,546 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:27:24,551 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:27:24,551 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:27:24,551 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:27:24,551 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:27:24,554 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:27:25,065 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:27:25,081 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:28:16,554 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:28:16,565 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:28:16,565 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:28:16,566 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:28:16,569 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:28:17,083 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:28:17,089 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:28:17,100 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:28:17,101 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:28:17,101 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:28:17,104 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:28:17,619 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:28:17,650 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:30:45,885 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:30:45,902 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:30:45,902 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:30:45,902 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:30:45,908 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:30:46,425 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:30:46,448 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:30:46,448 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:30:46,448 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:30:46,454 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:30:46,972 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:35:27,575 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:35:27,596 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:35:27,596 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:35:27,596 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:35:27,602 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:35:28,119 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:35:28,144 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:35:28,145 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:35:28,145 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:35:28,153 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:35:28,670 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:35:28,710 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:36:49,065 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:36:49,084 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:36:49,084 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:36:49,084 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:36:49,089 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:36:49,603 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:36:49,626 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:36:49,626 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:36:49,626 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:36:49,634 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:36:50,151 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:36:50,159 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:36:50,174 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:39:03,841 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:39:03,869 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:39:03,871 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:39:03,871 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:39:03,881 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:39:04,400 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:39:04,426 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:39:04,426 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:39:04,426 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:39:04,435 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:39:04,954 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:39:04,994 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:39:21,072 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:39:21,090 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:39:21,090 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:39:21,090 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:39:21,097 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:39:21,614 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:39:21,632 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:39:21,640 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:39:21,640 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:39:21,640 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:39:21,646 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:39:22,163 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:43:58,075 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:43:58,095 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:43:58,095 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:43:58,095 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:43:58,100 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:43:58,615 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:43:58,638 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:43:58,638 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:43:58,638 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:43:58,645 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:43:59,158 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:43:59,166 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:43:59,186 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:46:11,303 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:46:11,323 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:46:11,324 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:46:11,324 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:46:11,329 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:46:11,844 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:46:11,868 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:46:11,868 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:46:11,868 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:46:11,868 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:46:11,873 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:46:12,385 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:46:12,401 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:47:10,006 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:47:10,044 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:47:10,044 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:47:10,044 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:47:10,052 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:47:10,568 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:47:10,576 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:47:10,595 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:47:10,595 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:47:10,595 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:47:10,602 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:47:11,117 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:47:11,143 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:47:11,158 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:47:16,977 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:47:16,995 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:47:16,995 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:47:16,996 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:47:17,002 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:47:17,517 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:47:17,545 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:47:17,546 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:47:17,546 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:47:17,546 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:47:17,553 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:47:18,067 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:47:18,076 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:52:06,098 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:52:06,120 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:52:06,120 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:52:06,120 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:52:06,125 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:52:06,638 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:52:06,647 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:52:06,659 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:52:06,659 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:52:06,659 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:52:06,666 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:52:07,179 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:52:42,429 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:52:42,447 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:52:42,447 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:52:42,447 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:52:42,452 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:52:42,963 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:52:42,968 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:52:42,979 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:52:42,979 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:52:42,979 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:52:42,984 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:52:43,496 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:52:43,526 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:53:19,424 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:53:19,443 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:53:19,443 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:53:19,443 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:53:19,448 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:53:19,961 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:53:19,979 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:53:19,979 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:53:19,979 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:53:19,979 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:53:19,983 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:53:20,498 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:53:24,330 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:53:24,349 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:53:24,350 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:53:24,350 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:53:24,356 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:53:24,873 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:53:24,900 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:53:24,900 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:53:24,900 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:53:24,905 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:53:25,418 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:55:51,263 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:55:51,284 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:55:51,284 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:55:51,284 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:55:51,290 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:55:51,806 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:55:51,830 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:55:51,830 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:55:51,830 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:55:51,838 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:55:52,356 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:57:19,145 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:57:19,164 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:57:19,164 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:57:19,164 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:57:19,168 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:57:19,682 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:57:19,690 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:57:19,704 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:57:19,704 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:57:19,704 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:57:19,712 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:57:20,224 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:57:38,838 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:57:38,861 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:57:38,861 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:57:38,861 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:57:38,867 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:57:39,382 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:57:39,408 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:57:39,408 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:57:39,408 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:57:39,415 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:57:39,930 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:57:39,958 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:57:39,965 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:57:42,763 INFO     dbre_env | [DBRE] Episode reset | episode=1 task=1 difficulty=easy
+2026-04-01 19:57:42,778 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:57:42,779 INFO     dbre_env | [DBRE] Fix applied: 'add_index' - FORCE RECOVERY COMPLETED
+2026-04-01 19:57:42,779 INFO     dbre_env | [DBRE] Fix applied: 'add_index'. applied=['add_index']
+2026-04-01 19:57:42,782 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:57:43,296 INFO     dbre_env | [DBRE] Episode reset | episode=2 task=2 difficulty=medium
+2026-04-01 19:57:43,305 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 19:57:43,326 INFO     dbre_env | [DBRE] Healthy baseline applied | health=0.95 cpu=12 lat=25
+2026-04-01 19:57:43,326 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query' - FORCE RECOVERY COMPLETED
+2026-04-01 19:57:43,326 INFO     dbre_env | [DBRE] Fix applied: 'optimize_query'. applied=['optimize_query']
+2026-04-01 19:57:43,333 INFO     dbre_env | [DBRE] VERIFICATION PASSED — episode complete.
+2026-04-01 19:57:43,847 INFO     dbre_env | [DBRE] Episode reset | episode=3 task=3 difficulty=hard
+2026-04-01 19:57:43,876 WARNING  dbre_env | [DBRE] Simulated PARTIAL FAILURE injected
+2026-04-01 20:00:33,075 INFO     dbre_env | [DBRE] Episode reset | episode=9ff742bc-e65b-4b61-8ac8-bda6d5b2e231 task=1 difficulty=easy
+INFO:     127.0.0.1:60174 - "WebSocket /ws" [accepted]
+INFO:     connection open
+2026-04-01 20:06:30,953 INFO     dbre_env | [DBRE] Episode reset | episode=91663d81-e328-4cb6-af2a-6278ca96c32e task=1 difficulty=easy
+INFO:     connection closed
+INFO:     127.0.0.1:60195 - "WebSocket /ws" [accepted]
+INFO:     connection open
+2026-04-01 20:07:51,453 INFO     dbre_env | [DBRE] Episode reset | episode=6f0c257b-dbb7-4179-9b01-afabb0969cd5 task=1 difficulty=easy
+INFO:     connection closed

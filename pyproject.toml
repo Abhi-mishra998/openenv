@@ -1,0 +1,44 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# All rights reserved.
+#
+# This source code is licensed under the BSD-style license found in the
+# LICENSE file in the root directory of this source tree.
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openenv-dbre_env"
+version = "2.0.0"
+description = "Dbre Env environment for OpenEnv"
+requires-python = ">=3.10"
+dependencies = [
+    # Core OpenEnv runtime (provides FastAPI server + HTTP client types)
+    "openenv-core[core]>=0.2.1",
+    "python-dotenv>=1.0.0",
+    # Inference script dependencies
+    "openai>=1.0.0",
+    "requests>=2.31.0",
+    "typer>=0.24.1",
+    "pydantic-settings>=2.13.1",
+    "structlog>=25.5.0",
+    "tenacity>=9.1.4",
+    "rich>=14.3.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[project.scripts]
+# Server entry point - enables running via: uv run --project . server
+# or: python -m dbre_env.server.app
+server = "dbre_env.server.app:main"
+
+[tool.setuptools]
+include-package-data = true
+packages = ["dbre_env", "dbre_env.server"]
+package-dir = { "dbre_env" = ".", "dbre_env.server" = "server" }

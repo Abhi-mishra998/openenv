@@ -1,0 +1,15 @@
+name: dbre-environment
+version: 1.0.0
+entrypoint: server.app:app
+description: "Simulates real-world database incidents where an AI agent must diagnose and resolve performance and locking issues using production-like signals."
+author: "Abhishek Mishra"
+tasks:
+  - id: "1"
+    name: "easy_slow_query"
+    description: "Identify and fix a missing index causing slow query performance."
+  - id: "2"
+    name: "medium_load_issue"
+    description: "Handle database degradation caused by sudden traffic spike and unoptimized queries."
+  - id: "3"
+    name: "hard_deadlock"
+    description: "Resolve complex lock contention and deadlock chains involving multiple backend processes."
